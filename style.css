@@ -1,0 +1,72 @@
+body {
+    background-color: #E3F2FD; /* Baby Blue */
+    font-family: 'Comic Sans MS', 'cursive', sans-serif; /* Playful font */
+    margin: 0;
+    overflow: hidden; /* Keeps phrases from creating scrollbars */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #5C6BC0; /* Deeper blue for text */
+}
+
+/* Floating Text Styles */
+.floating-text {
+    position: absolute;
+    font-weight: bold;
+    font-size: 28px;
+    opacity: 0.8;
+}
+
+/* Randomized Positions & Slants */
+.t1 { top: 10%; left: 5%; transform: rotate(-15deg); }
+.t2 { top: 15%; right: 10%; transform: rotate(10deg); }
+.t3 { bottom: 20%; left: 8%; transform: rotate(-20deg); }
+.t4 { top: 50%; left: 2%; transform: rotate(5deg); }
+.t5 { bottom: 10%; right: 5%; transform: rotate(-10deg); }
+.t6 { top: 5%; left: 40%; transform: rotate(8deg); }
+.t7 { bottom: 15%; left: 45%; transform: rotate(-5deg); }
+.t8 { top: 40%; right: 3%; transform: rotate(15deg); }
+
+/* Center Container */
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 30px;
+    border-radius: 30px;
+    border: 3px dashed #F8BBD0; /* Soft pink border for kitty theme */
+    z-index: 10;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.photo-frame img {
+    width: 200px; /* Adjust size as needed */
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%; /* Circle photo */
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* The Button */
+.action-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 40px;
+    background-color: #F8BBD0; /* Kitty Pink */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    transition: transform 0.2s ease;
+}
+
+.action-button:hover {
+    transform: scale(1.1);
+    background-color: #F48FB1;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Question</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Ok batao, will you be my valentine?</h1>
+        
+        <div class="main-photo">
+            <img src="question.jpeg" alt="Pwease?" class="ask-img">
+        </div>
+
+        <h1><span>(pweaseeee)</span></h1>
+        
+        <div class="button-group">
+            <button class="btn yes-btn" onclick="location.href='page3.html'">Yesssssss</button>
+            
+            <button class="btn no-btn" id="noBtn" onclick="handleNoClick()">Noi</button>
+        </div>
+    </div>
+
+    <div id="popup" class="popup-overlay">
+        <div class="popup-content">
+            <img src="sori.jpg" alt="Sorry Face" class="sorry-img">
+            <p>Aise kaise noi? 🥺</p>
+            <button class="action-btn" onclick="closePopup()">ok sori</button>
+        </div>
+    </div>
+
+    <script>
+        let noCount = 0;
+
+        function handleNoClick() {
+            noCount++;
+            
+            if (noCount >= 3) {
+                // Show popup on 3rd click
+                document.getElementById('popup').style.display = 'flex';
+            } else {
+                // Move the button to a random spot for the first 2 clicks
+                const x = Math.random() * (window.innerWidth - 150);
+                const y = Math.random() * (window.innerHeight - 100);
+                const btn = document.getElementById('noBtn');
+                
+                btn.style.position = 'absolute';
+                btn.style.left = x + 'px';
+                btn.style.top = y + 'px';
+            }
+        }
+
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+            noCount = 0; 
+            
+            // Reset button position back to the center area
+            const btn = document.getElementById('noBtn');
+            btn.style.position = 'static'; 
+        }
+    </script>
+</body>
+</html>
